@@ -2,7 +2,7 @@
 
 namespace Tyuiu.GusevaAS.Sprint6.Task0.V14.Lib
 {
-    public class DataService
+    public class DataService : ISprint6Task0V14
     {
         public double Calculate(int x)
         {
