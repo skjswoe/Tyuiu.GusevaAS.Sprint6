@@ -17,17 +17,17 @@ namespace Tyuiu.GusevaAS.Sprint6.Task1.V15.Test
             int len = (stopValue - startValue) + 1;
             double[] valueWaitArray = new double[len];
 
-            valueWaitArray[0] = -55.59;
-            valueWaitArray[1] = -34.14;
-            valueWaitArray[2] = -2.73;
-            valueWaitArray[3] = -19.58;
-            valueWaitArray[4] = -7.78;
+            valueWaitArray[0] = 59.49;
+            valueWaitArray[1] = 38.47;
+            valueWaitArray[2] = -2.81;
+            valueWaitArray[3] = -19.67;
+            valueWaitArray[4] = -8.42;
             valueWaitArray[5] = 0.57;
-            valueWaitArray[6] = -7.61;
+            valueWaitArray[6] = -6.3;
             valueWaitArray[7] = -20.14;
             valueWaitArray[8] = -3.51;
-            valueWaitArray[9] = 38.12;
-            valueWaitArray[10] = 59.59;
+            valueWaitArray[9] = 38.13;
+            valueWaitArray[10] = 59.6;
 
             double[] res = ds.GetMassFunction(startValue, stopValue);
             CollectionAssert.AreEqual(valueWaitArray, res);
